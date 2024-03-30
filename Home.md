@@ -2,7 +2,7 @@
 
 [[Weapons]]
 
-Drones
+[[Drones]]
 
 Augments
 
